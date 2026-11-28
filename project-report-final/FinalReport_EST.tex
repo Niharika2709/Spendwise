@@ -1,0 +1,1215 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\begin{quote}
+\includegraphics[width=2.07826in,height=1.67778in,alt={About Us \textbar{} Thapar Institute of Engineering \& Technology, Patiala}]{./media/image1.jpeg}
+
+\textbf{PROJECT REPORT}
+
+\textbf{Smart Personal Finance \& Goal Management System}
+
+\textbf{Course Code: UCS503}
+
+\textbf{Course Title: Software Engineering}
+
+\textbf{Group: 3C41}
+
+\textbf{Submitted To}
+
+Ms. Nisha Thakur
+
+\textbf{Submitted By}
+\end{quote}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2092}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2267}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Roll Number}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Name}
+\end{quote}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+\textbf{1024030450}
+\end{quote}
+\end{minipage} & Niharika \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+\textbf{1024030443}
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Anushka Aggarwal
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+\textbf{1024030094}
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Riya Garg
+\end{quote}
+\end{minipage} \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+\textbf{1024030259}
+\end{quote}
+\end{minipage} & \begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Snehal Agarwal
+\end{quote}
+\end{minipage} \\
+\end{longtable}
+}
+
+\begin{quote}
+2026
+
+\textbf{THAPAR INSTITUTE OF ENGINEERING AND TECHNOLOGY, PATIALA}
+
+END SEMESTER EVALUATION
+\end{quote}
+
+\section{\texorpdfstring{Contents }{Contents }}\label{contents}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Abstract
+\item
+  Introduction and Problem Statement
+
+  \begin{enumerate}
+  \def\labelenumii{\arabic{enumii}.}
+  \item
+    Problem Statement
+  \item
+    Objectives
+  \item
+    Scope of the System
+  \item
+    Software Development Life Cycle Model
+  \end{enumerate}
+\item
+  System Workflow
+\item
+  Technology Stack
+\item
+  Functional Modules
+
+  \begin{enumerate}
+  \def\labelenumii{\arabic{enumii}.}
+  \item
+    Authentication Module
+  \item
+    Transaction Module
+  \item
+    Budget Module
+  \item
+    Goal Module
+  \item
+    Analytics Module
+  \item
+    Anomaly Detection and Rule Engine
+  \item
+    Scenario Simulation and Recommendations
+  \end{enumerate}
+\item
+  Database and API Design 13 7 Frontend and Security
+
+  \begin{enumerate}
+  \def\labelenumii{\arabic{enumii}.}
+  \item
+    Frontend Screens and Interface Evidence
+  \item
+    Security and Data Handling
+  \end{enumerate}
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\item
+  UML Diagrams
+\end{enumerate}
+
+8.1· Collaboration, Sequence, Activity, Swimlane and Use Case 28·32
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\item
+  Class Diagram
+\item
+  Component Diagram
+\item
+  Deployment Diagram
+\end{enumerate}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\item
+  Team Responsibilities
+\item
+  Development Plan
+\item
+  Testing Strategy
+\item
+  Expected Outcome
+\item
+  Conclusion
+\end{enumerate}
+
+\begin{quote}
+\textbf{Chapter 1}
+\end{quote}
+
+\section{\texorpdfstring{Abstract }{Abstract }}\label{abstract}
+
+\begin{quote}
+The Smart Personal Finance \& Goal Management System is a web-based
+application designed to help users manage income, expenses, budgets and
+financial goals in one place. The system combines transaction management
+with rule-based financial intelligence, anomaly detection, forecasting
+and scenario simulation.
+
+The proposed system follows a modular architecture with a React/Tailwind
+frontend, a REST API backend using Java and a MySQL database. The
+analytics layer uses transaction history to identify spending patterns,
+recurring behaviour and unusual transactions. A rule engine converts
+financial conditions into understandable alerts and recommendations,
+while Monte Carlo simulation is used for goal and scenario projections.
+
+The main objective is to provide users with a clear dashboard,
+structured financial records and explainable insights that can support
+better personal financial planning.
+
+\textbf{Chapter 2}
+\end{quote}
+
+\section{\texorpdfstring{Introduction and Problem Statement
+}{Introduction and Problem Statement }}\label{introduction-and-problem-statement}
+
+\begin{quote}
+Managing personal finances often involves multiple disconnected
+activities such as recording transactions, checking account balances,
+setting budgets, tracking savings goals and evaluating future financial
+plans. A user may therefore have the data but still lack a simple way to
+understand spending behaviour and the effect of different financial
+decisions.
+
+The proposed Smart Personal Finance \& Goal Management System addresses
+this problem by combining core personal-finance management with
+automated analysis. The system provides a single interface for
+transactions, categories, budgets and goals and extends these features
+with behaviour analysis, anomaly detection, a rule engine, forecasting
+and scenario comparison.
+\end{quote}
+
+\subsection{\texorpdfstring{2.1 Problem Statement
+}{2.1 Problem Statement }}\label{problem-statement}
+
+\begin{quote}
+Users need a simple and structured system to: record and categorize
+income and expenses; monitor balances and spending patterns; create and
+track budgets; create financial goals and monitor their progress;
+identify unusual spending behaviour; understand the reasons behind
+financial alerts; compare possible financial scenarios; and receive
+understandable recommendations based on their financial data.
+\end{quote}
+
+\subsection{\texorpdfstring{2.2 Objectives
+}{2.2 Objectives }}\label{objectives}
+
+\begin{quote}
+The main objectives are:
+\end{quote}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Develop secure user registration and login using JWT authentication.
+\item
+  Provide transaction creation, viewing, updating, deletion and
+  categorization.
+\item
+  Provide budget creation and monitoring.
+\item
+  Provide financial goal creation and progress tracking.
+\item
+  Generate monthly, category-wise and trend-based spending summaries.
+\item
+  Detect unusual or anomalous spending behaviour.
+\item
+  Implement a configurable rule engine for financial alerts.
+\item
+  Implement forecasting and Monte Carlo based scenario simulation.
+\item
+  Compare financial scenarios and generate explainable recommendations.
+\item
+  Provide a clean dashboard for balances, spending, goals and insights.
+\item
+  Test the application using unit, integration and property-based
+  testing.
+\end{enumerate}
+
+\subsection{\texorpdfstring{2.3 Scope of the System
+}{2.3 Scope of the System }}\label{scope-of-the-system}
+
+\begin{quote}
+\textbf{2.3.1 Core MVP Scope}
+
+The minimum viable product consists of:
+
+Register / Login
+
+Dashboard
+
+Add and manage transactions
+
+Transaction categorization
+
+Budget management
+
+Goal creation and tracking
+
+\textbf{2.3.2 Advanced Scope}
+
+The advanced feature flow consists of:
+
+Transaction history analysis
+
+Behaviour analysis
+
+Anomaly detection
+
+Rule engine
+
+Monte Carlo simulation
+
+Scenario comparison
+
+Smart recommendations
+\end{quote}
+
+Chapter 2
+
+\subsection{\texorpdfstring{2.4 Software Development Life Cycle Model
+}{2.4 Software Development Life Cycle Model }}\label{software-development-life-cycle-model}
+
+The project follows the Incremental SDLC Model. In this approach, the
+system is developed and delivered in a sequence of functional
+increments. Each increment adds a usable set of features to the existing
+application, followed by integration and testing. This approach suits
+the Smart Personal Finance \& Goal Management System because its core
+financial workflows can be built first and intelligent features can then
+be added progressively.
+
+\subsubsection{\texorpdfstring{Incremental development process for this
+project
+}{Incremental development process for this project }}\label{incremental-development-process-for-this-project}
+
+\includegraphics[width=6.75667in,height=6.75667in]{./media/image2.png}
+
+\textbf{Chapter 3}
+
+\section{\texorpdfstring{System Workflow
+}{System Workflow }}\label{system-workflow}
+
+The overall user workflow is:
+
+\begin{quote}
+\textbf{Register/Login} → \textbf{Dashboard} → \textbf{Add Transaction}
+→ \textbf{Categorize Transaction}
+
+→ \textbf{Create Goal} → \textbf{Track Goal}
+\end{quote}
+
+The intelligent-analysis workflow is:
+
+\begin{quote}
+\textbf{Transaction History} → \textbf{Behaviour Analysis} →
+\textbf{Anomaly Detection} → \textbf{Rule}
+
+\textbf{Engine} → \textbf{Monte Carlo Simulation} → \textbf{Scenario
+Comparison} → \textbf{Recommendation}
+\end{quote}
+
+\textbf{Chapter 4}
+
+\section{\texorpdfstring{Technology Stack
+}{Technology Stack }}\label{technology-stack}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2925}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5779}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Layer}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Technology / Tools}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Frontend
+\end{quote}
+\end{minipage} & React, Tailwind CSS \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Backend
+\end{quote}
+\end{minipage} & REST API, Java \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Database
+\end{quote}
+\end{minipage} & MySQL; synthetic financial data for the
+
+ML/analytics part \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Authentication
+\end{quote}
+\end{minipage} & JWT \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Data Analysis
+\end{quote}
+\end{minipage} & Pandas, NumPy \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Testing
+\end{quote}
+\end{minipage} & Pytest, Hypothesis, integration and propertybased
+tests \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+DevOps
+\end{quote}
+\end{minipage} & Docker, GitHub Actions \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Documentation
+\end{quote}
+\end{minipage} & API documentation, README and project report \\
+\end{longtable}
+}
+
+Table 4.1: Technology stack
+
+\section{\texorpdfstring{Chapter 5 }{Chapter 5 }}\label{chapter-5}
+
+\textbf{Functional Modules}
+
+\subsection{\texorpdfstring{5.1 Authentication Module
+}{5.1 Authentication Module }}\label{authentication-module}
+
+The authentication module supports registration and login. JWT-based
+authentication is used so that authenticated users can access protected
+financial data.
+
+\subsection{\texorpdfstring{5.2 Transaction Module
+}{5.2 Transaction Module }}\label{transaction-module}
+
+Users can add, view, update and delete transactions. Transactions can be
+categorized so that spending can later be analyzed by category and time
+period.
+
+\subsection{\texorpdfstring{5.3 Budget Module
+}{5.3 Budget Module }}\label{budget-module}
+
+Users can define budgets for relevant spending categories and monitor
+whether their actual spending remains within the selected limits.
+
+\subsection{\texorpdfstring{5.4 Goal Module
+}{5.4 Goal Module }}\label{goal-module}
+
+Users can create financial goals and track progress towards them. Goal
+information is also used by the analysis and scenario modules.
+
+\subsection{\texorpdfstring{5.5 Analytics Module
+}{5.5 Analytics Module }}\label{analytics-module}
+
+The analytics layer calculates financial metrics such as monthly
+spending, category-wise spending, average spending, savings and spending
+trends. It also identifies recurring patterns.
+
+\subsection{\texorpdfstring{5.6 Anomaly Detection
+}{5.6 Anomaly Detection }}\label{anomaly-detection}
+
+The system checks transaction and spending behaviour for unusual
+changes. For example, an increase in spending beyond a defined threshold
+can be treated as a possible anomaly.
+
+\subsection{\texorpdfstring{5.7 Rule Engine
+}{5.7 Rule Engine }}\label{rule-engine}
+
+The rule engine converts financial conditions into explainable actions.
+Example rules include:
+
+\begin{quote}
+If Food spending \emph{\textgreater{}} Food budget, generate a warning.
+
+If spending increases by more than 20\%, detect an anomaly.
+
+If goal probability \emph{\textless{}} 70\%, suggest increasing savings.
+\end{quote}
+
+Users can view, edit, enable or disable rules.
+
+\subsection{\texorpdfstring{5.8 Scenario Simulation
+}{5.8 Scenario Simulation }}\label{scenario-simulation}
+
+The system can compare possible financial scenarios. Monte Carlo
+simulation can produce probability ranges such as P10, P50 and P90
+projections for future outcomes.
+
+\subsection{\texorpdfstring{5.9 Recommendation Module
+}{5.9 Recommendation Module }}\label{recommendation-module}
+
+Recommendations are generated from financial metrics, rules, anomalies
+and scenario results. The system is intended to make recommendations
+explainable by showing the relevant rule or financial condition.
+
+\textbf{Chapter 6}
+
+\section{\texorpdfstring{Database and API Design
+}{Database and API Design }}\label{database-and-api-design}
+
+\subsection{\texorpdfstring{6.1 Database Design
+}{6.1 Database Design }}\label{database-design}
+
+The proposed database contains the following major tables:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2925}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5779}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Table}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Purpose}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+users
+\end{quote}
+\end{minipage} & User account and authentication information \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+accounts
+\end{quote}
+\end{minipage} & Financial account information \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+transactions
+\end{quote}
+\end{minipage} & Income and expense records \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+categories
+\end{quote}
+\end{minipage} & Transaction categories \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+budgets
+\end{quote}
+\end{minipage} & User budget information \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+goals
+\end{quote}
+\end{minipage} & Financial goals and progress \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+rules
+\end{quote}
+\end{minipage} & Configurable financial rules \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+anomalies
+\end{quote}
+\end{minipage} & Detected unusual spending events \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+scenarios
+\end{quote}
+\end{minipage} & Saved financial scenarios \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+households
+\end{quote}
+\end{minipage} & Household-level financial grouping \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+household members
+\end{quote}
+\end{minipage} & Users belonging to a household \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+approvals
+\end{quote}
+\end{minipage} & Approval records for relevant household actions \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+audit logs
+\end{quote}
+\end{minipage} & Records of important system actions \\
+\end{longtable}
+}
+
+\subsection{\texorpdfstring{6.2 API Design
+}{6.2 API Design }}\label{api-design}
+
+Representative API endpoints include:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2923}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5154}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Endpoint}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Purpose}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+POST /auth/register
+\end{quote}
+\end{minipage} & Register a new user \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+POST /auth/login
+\end{quote}
+\end{minipage} & Authenticate a user \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+GET /transactions
+\end{quote}
+\end{minipage} & Retrieve transactions \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+POST /transactions
+\end{quote}
+\end{minipage} & Add a transaction \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+PUT /transactions
+\end{quote}
+\end{minipage} & Update a transaction \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+DELETE /transactions
+\end{quote}
+\end{minipage} & Delete a transaction \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+GET /goals
+\end{quote}
+\end{minipage} & Retrieve goals \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+POST /goals
+\end{quote}
+\end{minipage} & Create a goal \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+PUT /goals
+\end{quote}
+\end{minipage} & Update a goal \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+GET /budgets
+\end{quote}
+\end{minipage} & Retrieve budgets \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+POST /budgets
+\end{quote}
+\end{minipage} & Create a budget \\
+\end{longtable}
+}
+
+Table 6.2: Representative API endpoints
+
+\textbf{Chapter 7}
+
+\section{\texorpdfstring{Frontend and Security
+}{Frontend and Security }}\label{frontend-and-security}
+
+\subsection{\texorpdfstring{7.1 Frontend Screens
+}{7.1 Frontend Screens }}\label{frontend-screens}
+
+The proposed frontend contains:
+
+\begin{quote}
+Login / Register
+
+Dashboard
+
+Transactions
+
+Budget
+
+Goals
+
+Scenario Planning
+
+Smart Insights
+
+Rules
+
+Profile
+\end{quote}
+
+The dashboard presents balance, income, expenses, savings, spending
+charts, goal progress, smart recommendations and anomaly alerts.
+
+\subsection{\texorpdfstring{7.2 Security and Data Handling
+}{7.2 Security and Data Handling }}\label{security-and-data-handling}
+
+The system includes:
+
+\begin{quote}
+JWT authentication; user-level access control; input validation;
+protected backend endpoints; secure handling of financial information;
+and audit logging for relevant system actions.
+\end{quote}
+
+\subsubsection{\texorpdfstring{User Registration Page
+}{User Registration Page }}\label{user-registration-page}
+
+\includegraphics[width=6.61347in,height=3.54236in]{./media/image3.jpg}
+
+\textbf{Figure A.1: User Registration Page}
+
+The registration interface allows a new user to create a SmartFinance
+account by entering a full name, email address and password, followed by
+password confirmation. The page introduces platform and highlights its
+purpose of organizing money, building better financial habits and
+supporting savings goals.
+
+\subsubsection{\texorpdfstring{User Login Page
+}{User Login Page }}\label{user-login-page}
+
+\includegraphics[width=6.61306in,height=3.50903in]{./media/image4.jpg}
+
+\textbf{Figure A.2: User Login Page}
+
+The login interface provides the entry point for registered users. It
+includes email and password fields, a sign-in action, a
+password-recovery option and a link to account creation. The displayed
+validation message illustrates the interface response to an unsuccessful
+sign-in attempt.
+
+\subsubsection{\texorpdfstring{Financial Dashboard
+}{Financial Dashboard }}\label{financial-dashboard}
+
+\includegraphics[width=6.61389in,height=3.49292in]{./media/image5.jpg}
+
+\textbf{Figure A.3: Financial Dashboard}
+
+The dashboard provides a consolidated overview of the
+user\textquotesingle s financial position. Summary cards display total
+balance, income, expenses and savings, while the spending overview
+visualizes expenses across categories such as shopping, food, transport,
+bills, entertainment and other expenses.
+
+\subsubsection{\texorpdfstring{Transaction Management
+}{Transaction Management }}\label{transaction-management}
+
+\includegraphics[width=6.61333in,height=3.44306in]{./media/image6.jpg}
+
+\textbf{Figure A.4: Transaction Management}
+
+The transaction page supports monitoring of recorded income and
+expenses. Summary cards show total income, total expenses and the
+resulting balance. Search and category/type filters help users locate
+records, while the transaction history presents the description,
+category, date, type and amount with edit and delete actions.
+
+\subsubsection{\texorpdfstring{Budget Management
+}{Budget Management }}\label{budget-management}
+
+\includegraphics[width=6.61347in,height=3.71181in]{./media/image7.jpg}
+
+\textbf{Figure A.5: Budget Management}
+
+The budget page summarizes the monthly budget, total amount spent and
+remaining balance. A progress indicator communicates budget utilization,
+and the category budget section displays the allocated amount and
+remaining amount for an individual category. Users can add, edit or
+remove budgets.
+
+\subsubsection{\texorpdfstring{Financial Goals
+}{Financial Goals }}\label{financial-goals}
+
+\includegraphics[width=6.61306in,height=3.51319in]{./media/image8.jpg}
+
+\textbf{Figure A.6: Financial Goals}
+
+The goals page enables users to define savings targets and monitor
+progress. The summary section displays the total target, amount saved,
+remaining amount and overall progress. Each goal card includes its
+deadline, saved amount, target amount, progress bar and an action to add
+money.
+
+\subsubsection{\texorpdfstring{Scenario Planning
+}{Scenario Planning }}\label{scenario-planning}
+
+\includegraphics[width=6.61306in,height=3.50903in]{./media/image9.jpg}
+
+\textbf{Figure A.7: Scenario Planning}
+
+The scenario planning interface compares alternative financial plans
+using monthly income, expenses and savings assumptions. It highlights a
+recommended scenario and its projected savings over the selected period,
+and provides a comparison area for reviewing individual scenarios.
+
+\subsubsection{\texorpdfstring{Financial Insights and Recommendations
+}{Financial Insights and Recommendations }}\label{financial-insights-and-recommendations}
+
+\includegraphics[width=6.6132in,height=3.52153in]{./media/image10.jpg}
+
+\textbf{Figure A.8: Financial Insights and Recommendations}
+
+The insights page summarizes spending indicators such as total spending,
+monthly savings, savings rate and the highest-spending category. It
+presents a smart insight, financial recommendations based on the
+displayed data and an anomaly-detection section for highlighting unusual
+spending behaviour.
+
+\subsubsection{\texorpdfstring{Rule Management
+}{Rule Management }}\label{rule-management}
+
+\includegraphics[width=6.61347in,height=3.45139in]{./media/image11.jpg}
+
+\textbf{Figure A.9: Rule Management}
+
+The rules page allows users to view and manage automation rules. Summary
+cards show the total, active and inactive rules. A rule card displays
+its name, status, category, priority, condition and resulting action,
+together with controls to enable, edit or delete the rule.
+
+\subsubsection{\texorpdfstring{Transaction Management
+}{Transaction Management }}\label{transaction-management-1}
+
+\includegraphics[width=6.61375in,height=3.47639in]{./media/image12.jpg}
+
+\textbf{Figure A.10: Transaction Management Page}
+
+The transaction management page provides an overview of the
+user\textquotesingle s recorded income and expenses. The summary cards
+display total income, total expenses and the current balance. In this
+captured example, total income is ■0, total expenses are ■30,200 and the
+resulting balance is −■30,200. The page includes a search field and
+category and transaction-type filters to help locate records. The
+Transaction History table displays each transaction\textquotesingle s
+description, category, date, type and amount, along with edit and delete
+controls. The screenshot shows two expense entries:
+\textquotesingle grocery\textquotesingle{} under Food and
+\textquotesingle phone\textquotesingle{} under Shopping.
+
+\subsection{\texorpdfstring{Implementation Status
+}{Implementation Status }}\label{implementation-status}
+
+The project has progressed from the proposal and design stage to an
+integrated working web application. The website screenshots supplied for
+this report demonstrate the implemented user-facing modules and their
+navigation structure. The application interface is organized around a
+consistent SmartFinance layout with a side navigation menu and dedicated
+pages for the principal financial workflows.
+
+\subsubsection{\texorpdfstring{14.1 Implemented user-facing modules
+}{14.1 Implemented user-facing modules }}\label{implemented-user-facing-modules}
+
+\textbf{Authentication:} Registration and login interfaces provide
+account creation and sign-in entry points. The login page also displays
+validation feedback for an unsuccessful sign-in attempt.
+
+\textbf{Dashboard:} A consolidated financial overview presents balance,
+income, expenses, savings and a category-wise spending visualization.
+
+\textbf{Transactions:} Users can review recorded transactions, search
+and filter the transaction list, and access edit and delete controls.
+Summary cards present income, expenses and balance.
+
+\textbf{Budgeting:} The budget interface presents the monthly
+allocation, amount spent, remaining budget and categorylevel progress,
+with controls for managing budgets.
+
+\textbf{Goals:} The goals interface displays target amount, savings
+accumulated, remaining amount, deadline and percentage progress, and
+provides an action to add money to a goal.
+
+\textbf{Scenario planning:} The interface compares financial assumptions
+and highlights a recommended scenario with projected savings.
+
+\textbf{Insights and rules:} Financial insights summarize spending
+patterns and recommendations, while the rules interface presents
+configurable automation rules and their active/inactive status.
+
+\subsubsection{\texorpdfstring{14.2 Integrated architecture
+}{14.2 Integrated architecture }}\label{integrated-architecture}
+
+The project report describes a three-layer web architecture consisting
+of a React/Tailwind frontend, a Java REST API backend and a MySQL
+database. JWT is identified as the authentication mechanism. The
+supplied deployment view expands the logical deployment into frontend,
+backend API, database, machinelearning/analytics and audit/security
+execution nodes. The class and component diagrams document the
+system\textquotesingle s principal domain entities and functional
+responsibilities.
+
+\subsubsection{\texorpdfstring{14.3 Scope and interpretation
+}{14.3 Scope and interpretation }}\label{scope-and-interpretation}
+
+The screenshots provide visual evidence of the implemented interface and
+sample application states. Features described in the original proposal
+but not visibly demonstrated in the supplied screenshots are not newly
+asserted here as fully validated capabilities. Financial projections and
+recommendations should be understood as application-generated
+decision-support outputs based on the inputs and assumptions provided by
+the user.
+
+\begin{quote}
+\textbf{Chapter 8}
+\end{quote}
+
+\section{\texorpdfstring{UML Diagrams
+}{UML Diagrams }}\label{uml-diagrams}
+
+\subsection{\texorpdfstring{8.1 Collaboration Diagram
+}{8.1 Collaboration Diagram }}\label{collaboration-diagram}
+
+\begin{quote}
+\includegraphics[width=6.26708in,height=3.44167in]{./media/image13.jpg}
+
+\textbf{Figure 8.1: Collaboration Diagram}
+\end{quote}
+
+\subsection{\texorpdfstring{8.2 Sequence Diagram
+}{8.2 Sequence Diagram }}\label{sequence-diagram}
+
+\includegraphics[width=6.26708in,height=4.45208in]{./media/image14.jpg}
+
+\begin{quote}
+\textbf{Figure 8.2: Sequence Diagram -- Smart Personal Finance \& Goal}
+
+\textbf{Management System}
+\end{quote}
+
+\subsection{\texorpdfstring{8.3 Activity Diagram
+}{8.3 Activity Diagram }}\label{activity-diagram}
+
+\includegraphics[width=6.26736in,height=5.32264in]{./media/image15.jpg}
+
+\begin{quote}
+\textbf{Figure 8.3: Activity Diagram}
+\end{quote}
+
+\subsection{\texorpdfstring{8.4 Swimlane / Partition Activity Diagram
+}{8.4 Swimlane / Partition Activity Diagram }}\label{swimlane-partition-activity-diagram}
+
+\includegraphics[width=6.26681in,height=4.78681in]{./media/image16.jpg}
+
+\begin{quote}
+\textbf{Figure 8.4: Swimlane Activity Diagram}
+\end{quote}
+
+\subsection{\texorpdfstring{8.5 Use Case Diagram
+}{8.5 Use Case Diagram }}\label{use-case-diagram}
+
+\includegraphics[width=6.26736in,height=6.47347in]{./media/image17.jpg}
+
+\begin{quote}
+\textbf{Figure 8.5: Use Case Diagram}
+\end{quote}
+
+\textbf{Figure 8.6. Class Diagram}
+
+\includegraphics[width=6.61389in,height=5.22847in]{./media/image18.jpg}
+
+\textbf{Figure 8.7. Component Diagram}
+
+\includegraphics[width=6.61389in,height=5.16028in]{./media/image19.jpg}
+
+\textbf{Figure 8.8. Deployment Diagram}
+
+\includegraphics[width=6.61389in,height=4.16181in]{./media/image20.jpg}
+
+\textbf{Figure 8.8: Deployment Diagram}
+
+\textbf{Chapter 9}
+
+\section{\texorpdfstring{Team Responsibilities
+}{Team Responsibilities }}\label{team-responsibilities}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2423}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6281}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Member}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Responsibility}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Riya Garg
+\end{quote}
+\end{minipage} & Backend and Database Lead: REST API, Java, MySQL, JWT
+authentication, APIs, database design, transaction/goal/budget modules,
+ER diagram, API documentation and backend architecture. \\
+Niharika & ML and Financial Intelligence Lead: Pandas/NumPy, transaction
+analysis, spending-habit detection, anomaly detection, forecasting,
+Monte Carlo simulation, scenario comparison and related algorithm
+documentation. \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Anushka Aggar- wal
+\end{quote}
+\end{minipage} & Frontend/UI/UX Lead: React, Tailwind CSS, dashboard,
+transactions, goals, budget, charts, scenario interface, insights
+interface, prototype/wireframes and user flow. \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Snehal Agarwal
+\end{quote}
+\end{minipage} & QA/DevOps and Rules Lead: rule engine, Pytest,
+Hypothesis, integration/property testing, GitHub Actions, Docker, code
+quality, README, testing and risk documentation, final project
+integration, final report \\
+\end{longtable}
+}
+
+\textbf{Chapter 10}
+
+\section{\texorpdfstring{Development Plan
+}{Development Plan }}\label{development-plan}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1982}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6722}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\begin{quote}
+\textbf{Period}
+\end{quote}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Planned Work}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Week 1
+\end{quote}
+\end{minipage} & Finalize architecture, technology stack, features and
+responsibilities. Riya works on backend/database/ER design; Niharika
+prepares transaction data and financial metrics; Anushka prepares
+prototype and dashboard wireframe; Snehal prepares Gantt, requirements,
+GitHub workflow and testing plan. \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Weeks 2--3
+\end{quote}
+\end{minipage} & Implement MVP flow: login, dashboard, transactions,
+categories, budget and goals. \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Weeks 4--6
+\end{quote}
+\end{minipage} & Implement smart features: transaction-history analysis,
+behaviour analysis, anomaly detection, rule engine, Monte Carlo
+simulation, scenario comparison and recommendations. \\
+\begin{minipage}[t]{\linewidth}\raggedright
+\begin{quote}
+Weeks 7--8
+\end{quote}
+\end{minipage} & Integration, bug fixing, testing, security checks,
+UI/chart refinement, documentation, screenshots, final report,
+presentation and project demonstration. \\
+\end{longtable}
+}
+
+\textbf{Chapter 11}
+
+\section{\texorpdfstring{Testing Strategy
+}{Testing Strategy }}\label{testing-strategy}
+
+Testing is planned at multiple levels:
+
+\begin{quote}
+\textbf{Unit testing:} individual backend functions, rules and
+calculations.
+
+\textbf{Integration testing:} interaction between frontend, backend and
+database.
+
+\textbf{Property-based testing:} validation of financial rules and
+calculations using Hypothesis.
+
+\textbf{Authentication testing:} login, protected routes and user-access
+control.
+
+\textbf{API testing:} validation of request and response behaviour.
+
+\textbf{Regression testing:} repeated verification after feature
+integration.
+
+\textbf{CI testing:} automated checks through GitHub Actions.
+\end{quote}
+
+\textbf{Chapter 12}
+
+\section{\texorpdfstring{Expected Outcome
+}{Expected Outcome }}\label{expected-outcome}
+
+The expected outcome is a working web application that combines
+personal-finance record keeping with financial intelligence. A user
+should be able to record transactions, monitor budgets and goals,
+inspect spending patterns, receive alerts about unusual behaviour and
+compare possible financial scenarios through a single dashboard.
+
+The system is also designed to keep recommendations understandable by
+connecting them to financial conditions and configurable rules rather
+than presenting unexplained outputs.
+
+\textbf{Chapter 13}
+
+\section{\texorpdfstring{Conclusion }{Conclusion }}\label{conclusion}
+
+The Smart Personal Finance \& Goal Management System integrates personal
+financial management, analytics and decision-support features into one
+application. The proposed architecture separates the frontend, backend,
+database and intelligence components, allowing the team to develop and
+test the system in parallel.
+
+The project begins with a focused MVP and then extends it with anomaly
+detection, rule-based insights, forecasting, Monte Carlo simulation and
+scenario comparison. The combination of these modules is intended to
+provide a structured and explainable approach to personal financial
+planning.
+
+\end{document}
